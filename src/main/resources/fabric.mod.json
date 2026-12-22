@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "vsevidclient",
+	"version": "1.0.0",
+	"name": "VsevidClient",
+	"description": "Custom client",
+	"authors": [
+		"Vsevid"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.ExampleMod"
+		]
+	},
+	"mixins": [
+		"modid.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
